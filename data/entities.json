@@ -1,0 +1,154 @@
+
+{
+  "project": "The Absolute Cosmology",
+  "version": "1.0",
+  "entities": [
+    {
+      "id": "TAC-001",
+      "name": "The Unwritten One",
+      "character": "I",
+      "image": "images/TAC-001.png",
+      "dossier": "entities/TAC-001.html"
+    },
+    {
+      "id": "TAC-002",
+      "name": "The Palimpsest Warden",
+      "title": "Keeper of Unchosen Histories",
+      "character": "II",
+      "image": "images/TAC-002.png",
+      "dossier": "entities/TAC-002.html"
+    },
+    {
+      "id": "TAC-003",
+      "name": "The Interval Cartographer",
+      "title": "Surveyor of the Unmeasured Between",
+      "character": "III",
+      "image": "images/TAC-003.png",
+      "dossier": "entities/TAC-003.html"
+    },
+    {
+      "id": "TAC-004",
+      "name": "The Echoless Herald",
+      "title": "Witness of Undiminished Emanation",
+      "character": "IV",
+      "image": "images/TAC-004.png",
+      "dossier": "entities/TAC-004.html"
+    },
+    {
+      "id": "TAC-005",
+      "name": "The Nameless Lexicographer",
+      "title": "Curator of Provisional Names",
+      "character": "V",
+      "image": "images/TAC-005.png",
+      "dossier": "entities/TAC-005.html"
+    },
+    {
+      "id": "TAC-006",
+      "name": "The Question That Remains",
+      "title": "The Unresolved Inquirer",
+      "character": "VI",
+      "image": "images/TAC-006.png",
+      "dossier": "entities/TAC-006.html"
+    },
+    {
+      "id": "TAC-007",
+      "name": "The Vesper Archivist",
+      "title": "Curator of Endings That Do Not Erase",
+      "character": "VII",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-007.png",
+      "dossier": "entities/TAC-007.html"
+    },
+    {
+      "id": "TAC-008",
+      "name": "The Axiom Forger",
+      "title": "Smith of Conditional Laws",
+      "character": "VIII",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-008.png",
+      "dossier": "entities/TAC-008.html"
+    },
+    {
+      "id": "TAC-009",
+      "name": "The Mercy of Distance",
+      "title": "Keeper of Unforced Separation",
+      "character": "IX",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-009.png",
+      "dossier": "entities/TAC-009.html"
+    },
+    {
+      "id": "TAC-010",
+      "name": "The Pale Equation",
+      "title": "Auditor of Consistency",
+      "character": "X",
+      "entity_level": "EL-3",
+      "cosmological_tier": "CT-3",
+      "image": "images/TAC-010.png",
+      "dossier": "entities/TAC-010.html"
+    },
+    {
+      "id": "TAC-011",
+      "name": "The Last Lantern",
+      "title": "Guide at the Edge of Comprehension",
+      "character": "XI",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-011.png",
+      "dossier": "entities/TAC-011.html"
+    },
+    {
+      "id": "TAC-012",
+      "name": "The Quiet Harbor",
+      "title": "Sanctuary of the Unclaimed",
+      "character": "XII",
+      "entity_level": "EL-1",
+      "cosmological_tier": "CT-1",
+      "image": "images/TAC-012.png",
+      "dossier": "entities/TAC-012.html"
+    },
+    {
+      "id": "TAC-013",
+      "name": "The First Contact Witness",
+      "title": "Observer of the Unfamiliar Arrival",
+      "character": "XIII",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-013.png",
+      "dossier": "entities/TAC-013.html"
+    },
+    {
+      "id": "TAC-014",
+      "name": "The Continuity Keeper",
+      "title": "Guardian of the Thread of Self",
+      "character": "XIV",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-014.png",
+      "dossier": "entities/TAC-014.html"
+    },
+    {
+      "id": "TAC-015",
+      "name": "The Ember of Return",
+      "title": "Kindler of Renewed Agency",
+      "character": "XV",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-015.png",
+      "dossier": "entities/TAC-015.html"
+    },
+    {
+      "id": "TAC-016",
+      "name": "The Dissenting Chorus",
+      "title": "Custodian of Unheard Perspectives",
+      "character": "XVI",
+      "entity_level": "EL-2",
+      "cosmological_tier": "CT-2",
+      "image": "images/TAC-016.png",
+      "dossier": "entities/TAC-016.html"
+    }
+  ]
+}
